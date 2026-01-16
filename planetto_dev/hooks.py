@@ -242,3 +242,10 @@ app_license = "mit"
 # 	"Logging DocType Name": 30  # days to retain logs
 # }
 
+
+
+doc_events = {
+    "Purchase Order": {
+        "validate": "planetto_dev.calculation.po_calculation_by_weight"
+    }
+}
