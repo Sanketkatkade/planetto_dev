@@ -14,7 +14,7 @@ def calculate_weight(doc, method=None):
         width = doc.custom_width or 0
         height = doc.custom_height_ or 0
 
-        weight = (dia * width * height) / 162300
+        weight = (dia * dia * height * 1) / 162300
 
     # Set calculated weight
     doc.weight_per_unit = weight
